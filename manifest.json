@@ -1,23 +1,23 @@
 {
-  "mainSha": "249b6beb6a5940c48808b0f8d6a29250de23800c",
-  "builtAt": 1791589647856,
+  "mainSha": "072d236b7c2cb003a8191b3efbffefad6333cb56",
+  "builtAt": 1798652837882,
   "minShell": 1,
   "files": {
     "build/index.cjs": "ab3636d07acb5fd5ab7742701709237eeeba8756a2a9c79372a0057e13192901",
     "build/preload.cjs": "43d4f0da7492bf3e0289a73011609c916c7e2382f5cc1eabae64e89e2799a4ca",
     "renderer/main_window/apple-touch-icon.png": "b97aa20b6ebc15fb799689cb4c95fb1e73bd49e40c143e9e8dccc6115653991a",
-    "renderer/main_window/index.html": "943619184132feac5b4452791d750997af284f9734fe5b3acf87d30974203900",
-    "renderer/main_window/phone.html": "a49b1050985b55c3fe36a19d8de23fab42ce1a7203c2fbb107afb48d76d6a2e7",
+    "renderer/main_window/index.html": "88c67d3fa286cddceb628ebf43b3b471d99294bdf089dbedb868ed178083e40f",
+    "renderer/main_window/phone.html": "a27c9ec9eb80651e71cb746b37b9d678edac56b8093afe35129899e4687a7a7b",
     "renderer/main_window/assets/enroll-JWxdSyZJ.js": "513199c57bcf0d0778371ac0471cd571ee24435b35c2c3121f4080a9ac3dad7f",
-    "renderer/main_window/assets/introductions-C5lig7bW.js": "2434d007b9242cb7b8c6633eabb56f5fe2dd12927a5be14fb984a7885eda4667",
-    "renderer/main_window/assets/main-C0EXkRd5.js": "69f76fc87ce8d69e385f2a4e415353dbd191d34d235ce0c4f96310b8ad682a4a",
-    "renderer/main_window/assets/nativeLink-CnFJfmrR.js": "9fe71534852a006514c883049f7abf06401dc0c808de5541f17f2ed3030c48cc",
+    "renderer/main_window/assets/introductions-DDO020WR.js": "bece15a6aced59c6cb88c4f34d73944bc71ee457727297abd046c915725d1058",
+    "renderer/main_window/assets/main-C2yukBOt.js": "9a786c99a618e76bda500f901fbf559d201e7b98c687a7ab72826e3163b3cbd2",
+    "renderer/main_window/assets/nativeLink-CHSaF8c7.js": "687030b026a1ffde1b4ef559cda94cab99023f7a4bd663c51c5e551b4425e50e",
     "renderer/main_window/assets/pcmSource.worklet-C6C9r5xa.js": "de8d291a6a178d4ca4d11b84cc3284fef0aa24af989ddd24f94b355c22e5f179",
-    "renderer/main_window/assets/phone-BDYY87KY.js": "8e646a05e209d4dd342cc81389fbd9520b0adc55e9f26c80520b263b940be24c",
-    "renderer/main_window/assets/phone-Vp-akNRY.css": "2b88dd5d07be1efa7c51ec215a8ba725d7ef1f196f51909601c5b5a5a002908e",
-    "renderer/main_window/assets/roomPicker-Dlsn1csb.js": "40f892c20dea8fa205f2daf22468f179a3ed77c89767ec59e822c629c709f54f",
+    "renderer/main_window/assets/phone-CSxSEqez.css": "48a972081cab66f2ee20d72be413b664450a04cdb9f42f48f6d17b8944160c80",
+    "renderer/main_window/assets/phone-CTp0m4Ph.js": "ba94e8f141e707405e94ac70ca779ce76b52d732017e9140650cf7d184e46dc2",
+    "renderer/main_window/assets/roomPicker-C8SnNO_4.js": "0b17b491420b6fd86ad00f501a40862f5672f468b1ed331bb8bc5b99746c2009",
     "renderer/main_window/assets/roomRole-C-yrJsbW.js": "e714a1b0de935d58f7924549bf769429a129148891c7a7a416d800f717c95eaa",
-    "renderer/main_window/assets/tile-B3P1XxZq.js": "58d8887daabfa0906f909be7db95bb5707c7a1ec1b86a44f845a9f92091498a7",
-    "renderer/main_window/assets/tile-Dsl06Zzv.css": "b8cc3973dc8fe06c5b2a14f92309a4ebec8df46f20dc799a3c245efbd5f623c1"
+    "renderer/main_window/assets/volumePopover-CAeT5DTN.js": "31fef08136a63e863bd7f0a08b6ea125a066919c7eb01abafa10f16fcf6dd642",
+    "renderer/main_window/assets/volumePopover-Dsl06Zzv.css": "b8cc3973dc8fe06c5b2a14f92309a4ebec8df46f20dc799a3c245efbd5f623c1"
   }
 }
